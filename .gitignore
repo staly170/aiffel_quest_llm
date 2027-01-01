@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# IDE (PyCharm)
+.idea/
+
+# oh-my-claudecode 작업 상태
+.omc/
